@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gift Boxes | Ambiance Creative</title>
+  <meta name="description" content="Handmade gift boxes for businesses and teams from Ambiance Creative, each packed by hand with a handwritten card.">
+  <meta name="theme-color" content="#134b4f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gift Boxes | Ambiance Creative">
+  <meta property="og:image" content="./images/amb-05828.webp">
+  <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./ambiance.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-page="gifts">
+  <a class="skip" href="./gifts.html#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="./shop.html">Shop</a>
+        <a href="./gifts.html">Gift Boxes</a>
+        <a href="./story.html">Our Story</a>
+        <a href="./contact.html">Contact</a>
+        <a class="btn btn--sm js-shop" data-shop-filter="candles" href="./index.html#shop">Shop candles</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="shop-hero">
+      <div class="wrap">
+        <h1 class="display">Gift boxes</h1>
+        <p class="lead">Handmade thank-you gifts for your clients and your team, with a handwritten card in every box.</p>
+      </div>
+    </section>
+
+    <section class="section gifts-shop" id="request">
+      <div class="wrap gifts-shop-grid">
+        <h2 class="sr-only">Gift box options</h2>
+        <ul class="products products--gifts">
+          <li class="product">
+            <div class="frame frame--rotate" data-rotate>
+              <img class="is-on" src="./images/amb-copper-4oz.webp" width="1400" height="1400" loading="lazy" decoding="async" alt="A copper 4 oz tin candle with its label lid leaning on the tin">
+              <img src="./images/amb-05716.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its lid beside it">
+            </div>
+            <div class="product-body"><h3>Tier 1</h3><p>A 4 oz candle in a copper or white tin, and a handwritten card.</p></div>
+            <div class="product-foot"><span class="price">On request</span><a class="btn btn--sm" href="./gifts.html#request-form" data-box="Tier 1" aria-label="Request the Tier 1 gift box">Request</a></div>
+          </li>
+          <li class="product">
+            <div class="frame frame--rotate" data-rotate>
+              <img class="is-on" src="./images/amb-05694.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="A brass-lidded candle, a patterned glass tumbler and Ambiance cards on a white table">
+              <img src="./images/amb-05636.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="A tin candle, a patterned glass tumbler and a wooden dish of Ambiance cards on a white table">
+            </div>
+            <div class="product-body"><h3>Tier 2</h3><p>A 6 oz candle in a scent you name, a tumbler with your logo, and a handwritten card.</p></div>
+            <div class="product-foot"><span class="price">On request</span><a class="btn btn--sm" href="./gifts.html#request-form" data-box="Tier 2" aria-label="Request the Tier 2 gift box">Request</a></div>
+          </li>
+        </ul>
+
+        <div class="request-col" id="request-form">
+          <h2 class="request-title">Request a gift box</h2>
+          <p class="request-lead">Tell us what you need and we will reply with a quote.</p>
+          <form class="form" data-mailto-form data-subject="Gift box request">
+            <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+            <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization" required></div>
+            <div class="field field--wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="f-box">Box</label>
+              <select id="f-box" name="box"><option value="Not sure yet">Not sure yet</option><option value="Tier 1">Tier 1</option><option value="Tier 2">Tier 2</option></select></div>
+            <div class="field"><label for="f-qty">How many</label><input id="f-qty" name="quantity" type="number" min="1" inputmode="numeric"></div>
+            <div class="field field--wide"><label for="f-msg">Notes <span>(optional)</span></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send request</button>
+              <p class="form-note" data-form-note hidden role="status">Your email app should open with your request. If it does not, write to us at orders@ambianceinspired.com.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="liquid" aria-hidden="true" data-start="#0f1816" data-end="#35605f" data-seed="4"></div>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></span>
+          <p class="footer-ask">Ordering for your team or your clients? Write to us and we will send you a gift box quote.</p>
+          <a class="footer-mail" href="mailto:orders@ambianceinspired.com">orders@ambianceinspired.com</a>
+          <a class="footer-phone" href="tel:+15759978566">(575) 997-8566</a>
+        </div>
+        <nav class="footer-col" aria-label="Footer">
+          <h3>Explore</h3>
+          <a href="./shop.html">Shop</a>
+          <a href="./gifts.html">Gift boxes</a>
+          <a href="./story.html">Our story</a>
+          <a href="./contact.html">Contact</a>
+        </nav>
+        <div class="footer-col">
+          <h3>Find us</h3>
+          <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Mesa%2C%20New%20Mexico" target="_blank" rel="noopener noreferrer" aria-label="La Mesa, New Mexico, open in Google Maps (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>La Mesa,<br>New Mexico</span></a>
+          <p>Local farmers markets</p>
+        </div>
+      </div>
+      <div class="footer-base">
+        <p>&copy; 2026 Ambiance Creative, LLC</p>
+        <nav class="footer-legal" aria-label="Legal">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+          <a href="./shipping-returns.html">Shipping &amp; Returns</a>
+        </nav>
+      </div>
+      <div class="footer-credit">
+        <a href="https://arrowheadcenter.nmsu.edu/program/nusenda_fintech_lab/index.html" target="_blank" rel="noopener noreferrer"><img src="./images/fintech-lab-logo.png" width="640" height="229" alt="Fintech Lab powered by Nusenda, ArrowHead Center"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./liquid.js" defer></script>
+  <script src="./ambiance.js" defer></script>
+</body>
+</html>
