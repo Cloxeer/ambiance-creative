@@ -22,9 +22,9 @@ site:
   type: web-developer
   meta:
     title: Ambiance Inspired | Made by hand, meant to be given
-    description: Handmade candles, glass tumblers and gifts from a family in La Mesa,
-      New Mexico. Thoughtful gift boxes for your clients and team, each with a
-      handwritten card.
+    description: Handmade candles, glass tumblers and gifts from a family in La
+      Mesa, New Mexico. Thoughtful gift boxes for your clients and team, each
+      with a handwritten card.
   theme:
     fontDisplay: EB Garamond
     fontBody: EB Garamond
@@ -62,7 +62,8 @@ site:
     eyebrow: ""
     headline: Made by hand, meant to be given.
     headlineAccent: ""
-    body: Candles, tumblers and gifts from the Ambiance family in La Mesa, New Mexico.
+    body: Candles, tumblers and gifts from the Ambiance family in La Mesa, New
+      Mexico.
     primaryCta:
       label: Shop candles
       href: "#shop"

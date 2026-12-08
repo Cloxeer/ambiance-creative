@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shop | Ambiance Creative</title>
-  <meta name="description" content="Handmade soy candles, glass tumblers and wooden cross benches from Ambiance Creative in La Mesa, New Mexico.">
+  <meta name="description" content="Handmade candles, tumblers, stickers and wooden cross benches from Ambiance Creative in La Mesa, New Mexico.">
   <meta name="theme-color" content="#134b4f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shop | Ambiance Creative">
@@ -18,23 +18,25 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="./shop.html">Shop</a>
         <a href="./gifts.html">Gift Boxes</a>
-        <a href="./story.html">Our Story</a>
+        <a href="./shop.html" aria-current="page">Shop</a>
+        <a href="./story.html">About</a>
         <a href="./contact.html">Contact</a>
-        <a class="btn btn--sm js-shop" data-shop-filter="candles" href="./index.html#shop">Shop candles</a>
+        <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
+    <div class="promo-bar"><a href="./gifts.html">Thanking your clients? Our gift boxes make it easy &rarr;</a></div>
+
     <section class="shop-hero">
       <div class="wrap">
-        <h1 class="display">Shop</h1>
-        <p class="lead">Handmade candles, tumblers and benches. Tell us your scent or design when you order.</p>
+        <h1 class="display">Make your house feel like home.</h1>
+        <p class="lead">Handmade candles, tumblers, stickers and benches.</p>
       </div>
     </section>
 
@@ -42,8 +44,8 @@
       <div class="wrap">
         <h2 class="sr-only">All products</h2>
         <div class="filter-bar" data-filter-bar role="group" aria-label="Filter products">
-          <div class="chips"><button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button><button type="button" class="chip" data-filter="candles" aria-pressed="false">Candles</button><button type="button" class="chip" data-filter="tumblers" aria-pressed="false">Tumblers</button><button type="button" class="chip" data-filter="benches" aria-pressed="false">Benches</button></div>
-          <p class="filter-count" data-filter-count aria-live="polite">11 items</p>
+          <div class="chips"><button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button><button type="button" class="chip" data-filter="candles" aria-pressed="false">Candles</button><button type="button" class="chip" data-filter="tumblers" aria-pressed="false">Tumblers</button><button type="button" class="chip" data-filter="stickers" aria-pressed="false">Stickers</button><button type="button" class="chip" data-filter="benches" aria-pressed="false">Benches</button></div>
+          <p class="filter-count" data-filter-count aria-live="polite">10 items</p>
         </div>
         <ul class="products products--shop" data-filter-grid>
           <li class="product" data-cat="candles">
@@ -53,31 +55,21 @@
               <img src="./images/amb-05728.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its lid beside it, seen from a different angle">
               <img src="./images/amb-05730.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A closed white 4 oz tin candle on a white table">
             </div>
-            <div class="product-body"><h3>White 4 oz Candle</h3><p>Fresh Air, Barbershop, Peach Mango Citric, Vintage Chrome, Wildflower Meadow</p></div>
+            <div class="product-body"><h3>White 4 oz Candle</h3><p>Fills a room. Five scents.</p></div>
             <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="White 4 oz Candle" aria-label="Order the White 4 oz Candle">Order</a></div>
           </li>
           <li class="product" data-cat="candles">
             <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-copper-4oz.webp" width="1400" height="1400" loading="lazy" decoding="async" style="object-position:50% 50%" alt="A copper 4 oz tin candle with its label lid leaning on the tin, on a white table">
-              <img src="./images/amb-05644.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:30% 62%" alt="A copper 4 oz tin candle beside a wooden dish of Ambiance cards">
+              <img class="is-on" src="./images/amb-copper-4oz.webp" width="1400" height="1400" loading="lazy" decoding="async" style="object-position:50% 50%" alt="A copper 4 oz Burn Slow tin candle with its label lid leaning on the tin, on a white table">
+              <img src="./images/amb-05644.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:30% 62%" alt="A copper 4 oz Burn Slow tin candle beside a wooden dish of Ambiance cards">
             </div>
-            <div class="product-body"><h3>Copper 4 oz Candle</h3><p>Fresh Air, Barbershop, Peach Mango Citric, Vintage Chrome, Wildflower Meadow</p></div>
+            <div class="product-body"><h3>Copper 4 oz Candle</h3><p>Warm copper for any shelf.</p></div>
             <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Copper 4 oz Candle" aria-label="Order the Copper 4 oz Candle">Order</a></div>
           </li>
           <li class="product" data-cat="candles">
-            <div class="tile" role="img" aria-label="6 oz Clear Glass Candle"><strong>6 oz</strong><span>Clear glass</span></div>
-            <div class="product-body"><h3>6 oz Clear Glass Candle</h3><p>Fresh Air, Barbershop, Peach Mango Citric</p></div>
+            <div class="frame"><img src="./images/amb-candle-shelf.webp" width="1400" height="1400" loading="lazy" decoding="async" style="object-position:30% 50%" alt="Clear glass Fresh Air and Wildflower Meadow candles on a wooden shelf"></div>
+            <div class="product-body"><h3>6 oz Clear Glass Candle</h3><p>Light it at dinner.</p></div>
             <div class="product-foot"><span class="price">$12</span><a class="btn btn--sm js-order" href="#" data-product="6 oz Clear Glass Candle" aria-label="Order the 6 oz Clear Glass Candle">Order</a></div>
-          </li>
-          <li class="product" data-cat="candles">
-            <div class="tile" role="img" aria-label="9 oz Clear Glass Candle"><strong>9 oz</strong><span>Clear glass</span></div>
-            <div class="product-body"><h3>9 oz Clear Glass Candle</h3><p>Wildflower Meadow, Burn Slow, Peach Mango Citric, Fresh Air</p></div>
-            <div class="product-foot"><span class="price">$16</span><a class="btn btn--sm js-order" href="#" data-product="9 oz Clear Glass Candle" aria-label="Order the 9 oz Clear Glass Candle">Order</a></div>
-          </li>
-          <li class="product" data-cat="candles">
-            <div class="tile" role="img" aria-label="10 oz Black Matte Candle"><strong>10 oz</strong><span>Black matte</span></div>
-            <div class="product-body"><h3>10 oz Black Matte Candle</h3><p>Fresh Air, Vintage Chrome, Barbershop</p></div>
-            <div class="product-foot"><span class="price">$20</span><a class="btn btn--sm js-order" href="#" data-product="10 oz Black Matte Candle" aria-label="Order the 10 oz Black Matte Candle">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
             <div class="frame frame--rotate" data-rotate>
@@ -86,7 +78,7 @@
               <img src="./images/amb-05740.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with New Mexico in teal script">
               <img src="./images/amb-05745.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with the words New Mexico repeated in gold">
             </div>
-            <div class="product-body"><h3>New Mexico Tumbler</h3><p>16 oz glass with a bamboo lid and straw, in several designs.</p></div>
+            <div class="product-body"><h3>New Mexico Tumbler</h3><p>Iced coffee with home pride.</p></div>
             <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Tumbler" aria-label="Order the New Mexico Tumbler">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
@@ -95,7 +87,7 @@
               <img src="./images/amb-05750.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A frosted glass tumbler printed with the word Mama in black">
               <img src="./images/amb-05753.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A frosted glass tumbler printed with the word Mama in pink">
             </div>
-            <div class="product-body"><h3>Mama Frosted Tumbler</h3><p>Frosted 16 oz glass with a bamboo lid and straw.</p></div>
+            <div class="product-body"><h3>Mama Frosted Tumbler</h3><p>A gift she'll use every day.</p></div>
             <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Mama Frosted Tumbler" aria-label="Order the Mama Frosted Tumbler">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
@@ -103,38 +95,34 @@
               <img class="is-on" src="./images/amb-05737.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with a yellow Navajo design">
               <img src="./images/amb-05738.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with a gold Navajo design">
             </div>
-            <div class="product-body"><h3>Navajo Design Tumbler</h3><p>16 oz glass with a bamboo lid and straw.</p></div>
+            <div class="product-body"><h3>Navajo Design Tumbler</h3><p>Southwest color for mornings.</p></div>
             <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Navajo Design Tumbler" aria-label="Order the Navajo Design Tumbler">Order</a></div>
+          </li>
+          <li class="product" data-cat="stickers">
+            <div class="frame"><img src="./images/amb-05816.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A New Mexico sticker in four colors, held in its packet"></div>
+            <div class="product-body"><h3>New Mexico Sticker</h3><p>Four colors of home.</p></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Sticker" aria-label="Order the New Mexico Sticker">Order</a></div>
+          </li>
+          <li class="product" data-cat="stickers">
+            <div class="frame"><img src="./images/amb-05818.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A yucca flower sticker, held in its packet"></div>
+            <div class="product-body"><h3>Yucca Sticker</h3><p>The state flower, in bloom.</p></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="Yucca Sticker" aria-label="Order the Yucca Sticker">Order</a></div>
+          </li>
+          <li class="product" data-cat="stickers">
+            <div class="frame"><img src="./images/amb-05823.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A heart-shaped New Mexico sticker, held in its packet"></div>
+            <div class="product-body"><h3>New Mexico Heart Sticker</h3><p>Love where you live.</p></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Heart Sticker" aria-label="Order the New Mexico Heart Sticker">Order</a></div>
           </li>
           <li class="product" data-cat="benches">
             <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05609.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:40% 50%" alt="A white wooden cross bench tied with a red bow on a green lawn">
+              <img class="is-on" src="./images/amb-05619.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 35%" alt="The top of a white wooden cross bench with a red bow and the cross cut-out">
+              <img src="./images/amb-05609.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:40% 50%" alt="A white wooden cross bench tied with a red bow on a green lawn">
               <img src="./images/amb-05598.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:55% 50%" alt="A white wooden cross bench with a red bow, seen from the side">
-              <img src="./images/amb-05584.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:50% 70%" alt="A white wooden bench with a red bow in a field with mountains behind">
-              <img src="./images/amb-05619.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 40%" alt="A close view of the cross cut-outs on the bench top">
             </div>
-            <div class="product-body"><h3>Wooden Cross Bench, Whitetail</h3><p>13-ply Baltic birch. 100% satisfaction or we buy it back.</p></div>
-            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm js-order" href="#" data-product="Wooden Cross Bench, Whitetail" aria-label="Order the Wooden Cross Bench, Whitetail">Order</a></div>
-          </li>
-          <li class="product is-out" data-cat="benches">
-            <div class="tile" role="img" aria-label="Wooden Cross Bench, Russet Stain, sold out"><strong>Sold out</strong><span>Back soon</span></div>
-            <div class="product-body"><h3>Wooden Cross Bench, Russet Stain</h3><p>13-ply Baltic birch in a russet stain.</p></div>
-            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm btn--quiet" href="mailto:orders@ambianceinspired.com?subject=Notify%20me%3A%20Wooden%20Cross%20Bench%20Russet%20Stain" aria-label="Get notified when Wooden Cross Bench, Russet Stain returns">Notify me</a></div>
-          </li>
-          <li class="product is-out" data-cat="benches">
-            <div class="tile" role="img" aria-label="Wooden Cross Bench, Clear Finish, sold out"><strong>Sold out</strong><span>Back soon</span></div>
-            <div class="product-body"><h3>Wooden Cross Bench, Clear Finish</h3><p>13-ply Baltic birch with a clear finish.</p></div>
-            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm btn--quiet" href="mailto:orders@ambianceinspired.com?subject=Notify%20me%3A%20Wooden%20Cross%20Bench%20Clear%20Finish" aria-label="Get notified when Wooden Cross Bench, Clear Finish returns">Notify me</a></div>
+            <div class="product-body"><h3>Wooden Cross Bench</h3><p>Handmade, and ready to gift with a bow.</p></div>
+            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm js-order" href="#" data-product="Wooden Cross Bench" aria-label="Order the Wooden Cross Bench">Order</a></div>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <section class="shop-gifts">
-      <div class="wrap">
-        <h2 class="display">Ordering for a team or your clients?</h2>
-        <p class="lead">Our gift boxes come with a handwritten card, and can carry your logo.</p>
-        <a class="btn" href="./gifts.html">See gift boxes</a>
       </div>
     </section>
   </main>
@@ -144,22 +132,22 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <span class="logo"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></span>
-          <p class="footer-ask">Ordering for your team or your clients? Write to us and we will send you a gift box quote.</p>
+          <span class="logo"><img class="logo-star" src="./images/ac-star.svg" width="30" height="30" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></span>
+          <p class="footer-ask">Thanking your clients? Write to us and we will send you a gift box quote.</p>
           <a class="footer-mail" href="mailto:orders@ambianceinspired.com">orders@ambianceinspired.com</a>
           <a class="footer-phone" href="tel:+15759978566">(575) 997-8566</a>
         </div>
         <nav class="footer-col" aria-label="Footer">
           <h3>Explore</h3>
-          <a href="./shop.html">Shop</a>
           <a href="./gifts.html">Gift boxes</a>
-          <a href="./story.html">Our story</a>
+          <a href="./shop.html">Shop</a>
+          <a href="./story.html">About</a>
           <a href="./contact.html">Contact</a>
         </nav>
         <div class="footer-col">
           <h3>Find us</h3>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Mesa%2C%20New%20Mexico" target="_blank" rel="noopener noreferrer" aria-label="La Mesa, New Mexico, open in Google Maps (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>La Mesa,<br>New Mexico</span></a>
-          <p>Local farmers markets</p>
+          <p>Find us at local farmers markets</p>
         </div>
       </div>
       <div class="footer-base">

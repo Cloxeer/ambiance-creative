@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gift Boxes | Ambiance Creative</title>
-  <meta name="description" content="Handmade gift boxes for businesses and teams from Ambiance Creative, each packed by hand with a handwritten card.">
+  <meta name="description" content="Thank-you gift boxes for businesses from Ambiance Creative: your logo, hand-poured candles and a card written just for your clients. We take care of the packing.">
   <meta name="theme-color" content="#134b4f">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Gift Boxes | Ambiance Creative">
-  <meta property="og:image" content="./images/amb-05828.webp">
+  <meta property="og:image" content="./images/amb-giftbox.webp">
   <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./ambiance.css">
   <script>document.documentElement.classList.add("js");</script>
@@ -18,61 +18,99 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="./gifts.html" aria-current="page">Gift Boxes</a>
         <a href="./shop.html">Shop</a>
-        <a href="./gifts.html">Gift Boxes</a>
-        <a href="./story.html">Our Story</a>
+        <a href="./story.html">About</a>
         <a href="./contact.html">Contact</a>
-        <a class="btn btn--sm js-shop" data-shop-filter="candles" href="./index.html#shop">Shop candles</a>
+        <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="shop-hero">
+    <section class="shop-hero page-hero--center">
       <div class="wrap">
-        <h1 class="display">Gift boxes</h1>
-        <p class="lead">Handmade thank-you gifts for your clients and your team, with a handwritten card in every box.</p>
+        <p class="eyebrow">Gift boxes</p>
+        <h1 class="display">A <span class="nowrap">thank-you</span> your clients will keep.</h1>
+        <p class="lead">Your logo, our hand-poured candles and a card written just for them. We'll take care of the packing.</p>
+        <a class="btn" href="./gifts.html#request">Get a Quote</a>
       </div>
     </section>
 
-    <section class="section gifts-shop" id="request">
-      <div class="wrap gifts-shop-grid">
+    <section class="section" id="boxes">
+      <div class="wrap">
         <h2 class="sr-only">Gift box options</h2>
-        <ul class="products products--gifts">
-          <li class="product">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-copper-4oz.webp" width="1400" height="1400" loading="lazy" decoding="async" alt="A copper 4 oz tin candle with its label lid leaning on the tin">
-              <img src="./images/amb-05716.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its lid beside it">
-            </div>
-            <div class="product-body"><h3>Tier 1</h3><p>A 4 oz candle in a copper or white tin, and a handwritten card.</p></div>
-            <div class="product-foot"><span class="price">On request</span><a class="btn btn--sm" href="./gifts.html#request-form" data-box="Tier 1" aria-label="Request the Tier 1 gift box">Request</a></div>
-          </li>
-          <li class="product">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05694.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="A brass-lidded candle, a patterned glass tumbler and Ambiance cards on a white table">
-              <img src="./images/amb-05636.webp" width="2000" height="1333" loading="lazy" decoding="async" alt="A tin candle, a patterned glass tumbler and a wooden dish of Ambiance cards on a white table">
-            </div>
-            <div class="product-body"><h3>Tier 2</h3><p>A 6 oz candle in a scent you name, a tumbler with your logo, and a handwritten card.</p></div>
-            <div class="product-foot"><span class="price">On request</span><a class="btn btn--sm" href="./gifts.html#request-form" data-box="Tier 2" aria-label="Request the Tier 2 gift box">Request</a></div>
-          </li>
-        </ul>
+        <figure class="box-feature" data-reveal>
+          <img src="./images/amb-giftbox-cutout.webp" width="1200" height="1562" loading="lazy" alt="An open kraft gift box with the AC seal, holding a logo tumbler and a candle, with an illustrated thank-you card and a business card">
+        </figure>
+        <div class="box-cards">
+          <article class="box-card" data-reveal>
+            <img class="box-star" src="./images/ac-star.svg" width="52" height="52" alt="">
+            <p class="eyebrow">The Simple <span class="nowrap">Thank-You</span></p>
+            <h3>Warm Thanks</h3>
+            <hr class="box-rule">
+            <ul class="box-list">
+              <li>4 oz candle in copper or white</li>
+              <li>Handwritten card</li>
+              <li>Kraft gift box with AC seal</li>
+            </ul>
+            <p class="box-price">From $[PRICE] / box</p>
+            <a class="btn btn--outline" href="./gifts.html#request" data-box="Warm Thanks">Choose Warm Thanks</a>
+          </article>
+          <article class="box-card box-card--featured" data-reveal style="--d:0.08s">
+            <img class="box-star" src="./images/ac-star.svg" width="52" height="52" alt="">
+            <p class="eyebrow">The Full <span class="nowrap">Thank-You</span> &middot; Most Popular</p>
+            <h3>Warmest Thanks</h3>
+            <hr class="box-rule">
+            <ul class="box-list">
+              <li>6 oz candle in a scent you name</li>
+              <li>16 oz tumbler with your logo</li>
+              <li>Handwritten card</li>
+              <li>Kraft gift box with AC seal</li>
+            </ul>
+            <p class="box-price">From $[PRICE] / box</p>
+            <a class="btn" href="./gifts.html#request" data-box="Warmest Thanks">Choose Warmest Thanks</a>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <div class="request-col" id="request-form">
-          <h2 class="request-title">Request a gift box</h2>
-          <p class="request-lead">Tell us what you need and we will reply with a quote.</p>
+    <section class="section section--grey" id="how">
+      <div class="wrap split split--about">
+        <figure class="split-media" data-reveal>
+          <div class="frame frame--wide"><img data-parallax src="./images/amb-05828.webp" width="2000" height="1333" loading="lazy" alt="Two women from the Ambiance family packing gift bags at an outdoor table"></div>
+        </figure>
+        <div class="split-copy">
+          <h2 class="display" data-reveal>How it works</h2>
+          <ol class="how-list" data-reveal style="--d:0.08s">
+            <li>Choose a box and share your logo</li>
+            <li>Approve your design</li>
+            <li>We pack each one with care and deliver</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-dark" id="request">
+      <div class="wrap quote-form-grid">
+        <div>
+          <h2 class="display" data-reveal>Let's put your box together!</h2>
+          <p class="lead" data-reveal style="--d:0.08s">We'll get back to you within <span class="nowrap">[1 business day]</span>.</p>
+        </div>
+        <div class="form-card" data-reveal style="--d:0.1s">
           <form class="form" data-mailto-form data-subject="Gift box request">
             <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
             <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization" required></div>
-            <div class="field field--wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+            <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
             <div class="field"><label for="f-box">Box</label>
-              <select id="f-box" name="box"><option value="Not sure yet">Not sure yet</option><option value="Tier 1">Tier 1</option><option value="Tier 2">Tier 2</option></select></div>
+              <select id="f-box" name="box"><option value="Warm Thanks">Warm Thanks</option><option value="Warmest Thanks" selected>Warmest Thanks</option><option value="Not sure yet">Not sure yet</option></select></div>
             <div class="field"><label for="f-qty">How many</label><input id="f-qty" name="quantity" type="number" min="1" inputmode="numeric"></div>
-            <div class="field field--wide"><label for="f-msg">Notes <span>(optional)</span></label><textarea id="f-msg" name="message" rows="3"></textarea></div>
+            <div class="field"><label for="f-date">Needed by</label><input id="f-date" name="needed-by" type="date"></div>
             <div class="form-actions">
-              <button class="btn" type="submit">Send request</button>
+              <button class="btn" type="submit">Send Request</button>
               <p class="form-note" data-form-note hidden role="status">Your email app should open with your request. If it does not, write to us at orders@ambianceinspired.com.</p>
             </div>
           </form>
@@ -86,22 +124,22 @@
     <div class="wrap">
       <div class="footer-grid">
         <div class="footer-brand">
-          <span class="logo"><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Spreading the Ambiance</span></span>
-          <p class="footer-ask">Ordering for your team or your clients? Write to us and we will send you a gift box quote.</p>
+          <span class="logo"><img class="logo-star" src="./images/ac-star.svg" width="30" height="30" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></span>
+          <p class="footer-ask">Thanking your clients? Write to us and we will send you a gift box quote.</p>
           <a class="footer-mail" href="mailto:orders@ambianceinspired.com">orders@ambianceinspired.com</a>
           <a class="footer-phone" href="tel:+15759978566">(575) 997-8566</a>
         </div>
         <nav class="footer-col" aria-label="Footer">
           <h3>Explore</h3>
-          <a href="./shop.html">Shop</a>
           <a href="./gifts.html">Gift boxes</a>
-          <a href="./story.html">Our story</a>
+          <a href="./shop.html">Shop</a>
+          <a href="./story.html">About</a>
           <a href="./contact.html">Contact</a>
         </nav>
         <div class="footer-col">
           <h3>Find us</h3>
           <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Mesa%2C%20New%20Mexico" target="_blank" rel="noopener noreferrer" aria-label="La Mesa, New Mexico, open in Google Maps (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>La Mesa,<br>New Mexico</span></a>
-          <p>Local farmers markets</p>
+          <p>Find us at local farmers markets</p>
         </div>
       </div>
       <div class="footer-base">
