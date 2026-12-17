@@ -1,6 +1,6 @@
 /**
  * Ambiance Creative site script: mobile menu, header hide-on-scroll, headline word rise, one-shot reveals,
- * gentle photo parallax, and the single shop / gift-box links.
+ * gentle photo parallax, the single shop / gift-box links, the cart (product pages, cart page, header count) and the gift form file picker.
  * Set SHOP_URL (checkout provider link) once payments are chosen; every .js-shop button picks it up.
  * Motion is transform + opacity only and is skipped with prefers-reduced-motion.
  */
@@ -109,19 +109,26 @@
       var lines = [];
       var message = "";
       var who = "";
+      var logoName = "";
       Array.prototype.forEach.call(form.querySelectorAll("input, select, textarea"), function (el) {
+        if (el.type === "file") { logoName = el.files && el.files[0] ? el.files[0].name : ""; return; }
+        if (el.type === "radio" && !el.checked) { return; }
         var value = (el.value || "").trim();
         if (!el.name || !value) { return; }
         if (el.name === "message") { message = value; return; }
         var label = form.querySelector('label[for="' + el.id + '"]');
-        var text = label ? label.firstChild.textContent.trim() : el.name;
+        var text = el.getAttribute("data-label") || (label ? label.firstChild.textContent.trim() : el.name);
         lines.push(text + ": " + value);
         if (el.name === "company" || (el.name === "name" && !who)) { who = value; }
       });
+      if (logoName) { lines.push("Logo file: " + logoName + " (I will attach it to this email)"); }
       if (message) { lines.push("", message); }
       var subject = (form.getAttribute("data-subject") || "Message") + (who ? " from " + who : "");
       var note = form.querySelector("[data-form-note]");
-      if (note) { note.hidden = false; }
+      if (note) {
+        note.hidden = false;
+        if (logoName) { note.textContent = "Your email app should open with your request. Please attach your logo file (" + logoName + ") to that email before you send it."; }
+      }
       window.location.href = "mailto:" + ORDER_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
     });
   });
@@ -132,6 +139,177 @@
       if (sel) { sel.value = b.getAttribute("data-box"); }
     });
   });
+
+  // ---- Cart: a small list kept in this browser (localStorage). Checkout hands off to CHECKOUT_URL once one is set. ----
+  var CHECKOUT_URL = ""; // e.g. a Square checkout / payment link. Empty = the cart opens an email to the family with the order in it.
+  var CART_KEY = "ambiance-cart-v1";
+  function readCart() {
+    try {
+      var list = JSON.parse(window.localStorage.getItem(CART_KEY) || "[]");
+      return Array.isArray(list) ? list : [];
+    } catch (err) { return []; }
+  }
+  function writeCart(list) {
+    try { window.localStorage.setItem(CART_KEY, JSON.stringify(list)); } catch (err) { /* private mode: the cart lasts for this page only */ }
+    paintCount();
+  }
+  function cartCount(list) { return list.reduce(function (n, it) { return n + it.qty; }, 0); }
+  function money(n) { return "$" + n; }
+  function optsText(opts) { return Object.keys(opts).map(function (k) { return k + ": " + opts[k]; }).join(" · "); }
+  function paintCount() {
+    var n = cartCount(readCart());
+    Array.prototype.forEach.call(document.querySelectorAll("[data-cart-count]"), function (el) { el.textContent = n > 0 ? "(" + n + ")" : ""; });
+    Array.prototype.forEach.call(document.querySelectorAll(".nav-cart"), function (a) { a.setAttribute("aria-label", n > 0 ? "Cart, " + n + (n === 1 ? " item" : " items") : "Cart"); });
+  }
+  paintCount();
+  window.addEventListener("storage", paintCount);
+
+  // Product page: option buttons, thumbnails, quantity, Add to order
+  var product = document.querySelector("[data-product]");
+  if (product) {
+    var mainImg = product.querySelector("[data-pdp-main]");
+    var qtyVal = product.querySelector("[data-qty-val]");
+    var qty = 1;
+    var chosen = {};
+    function showImage(src, alt) {
+      if (!mainImg || !src || mainImg.getAttribute("src") === src) { return; }
+      var next = new Image();
+      next.onload = function () { mainImg.src = src; if (alt) { mainImg.alt = alt; } mainImg.classList.remove("is-swapping"); };
+      mainImg.classList.add("is-swapping");
+      next.src = src;
+    }
+    function syncThumbs() {
+      Array.prototype.forEach.call(product.querySelectorAll("[data-thumb]"), function (t) {
+        var name = t.getAttribute("data-opt-name");
+        var on = name ? chosen[name] === t.getAttribute("data-opt-value") : t.getAttribute("data-img") === mainImg.getAttribute("src");
+        t.classList.toggle("is-on", on);
+      });
+    }
+    Array.prototype.forEach.call(product.querySelectorAll("[data-opt]"), function (b) {
+      if (b.classList.contains("is-on")) { chosen[b.getAttribute("data-opt")] = b.getAttribute("data-value"); }
+      b.addEventListener("click", function () {
+        var name = b.getAttribute("data-opt");
+        Array.prototype.forEach.call(product.querySelectorAll('[data-opt="' + name + '"]'), function (o) {
+          var on = o === b;
+          o.classList.toggle("is-on", on);
+          o.setAttribute("aria-pressed", String(on));
+        });
+        chosen[name] = b.getAttribute("data-value");
+        showImage(b.getAttribute("data-img"), b.getAttribute("data-alt"));
+        syncThumbs();
+      });
+    });
+    Array.prototype.forEach.call(product.querySelectorAll("button[data-thumb]"), function (t) {
+      t.addEventListener("click", function () {
+        var name = t.getAttribute("data-opt-name");
+        if (name) {
+          var btn = product.querySelector('[data-opt="' + name + '"][data-value="' + t.getAttribute("data-opt-value") + '"]');
+          if (btn) { btn.click(); }
+        } else {
+          showImage(t.getAttribute("data-img"), t.getAttribute("data-alt"));
+          Array.prototype.forEach.call(product.querySelectorAll("button[data-thumb]"), function (o) { o.classList.toggle("is-on", o === t); });
+        }
+      });
+    });
+    function setQty(n) { qty = Math.max(1, Math.min(99, n)); qtyVal.textContent = String(qty); }
+    product.querySelector("[data-qty-minus]").addEventListener("click", function () { setQty(qty - 1); });
+    product.querySelector("[data-qty-plus]").addEventListener("click", function () { setQty(qty + 1); });
+    var status = product.querySelector("[data-add-status]");
+    product.querySelector("[data-add]").addEventListener("click", function () {
+      var list = readCart();
+      var opts = {};
+      ["Color", "Scent"].forEach(function (k) { if (chosen[k]) { opts[k] = chosen[k]; } });
+      var id = product.getAttribute("data-id");
+      var key = id + "|" + optsText(opts);
+      var found = null;
+      list.forEach(function (it) { if (it.key === key) { found = it; } });
+      if (found) { found.qty = Math.min(99, found.qty + qty); } else {
+        list.push({ key: key, id: id, name: product.getAttribute("data-name"), price: Number(product.getAttribute("data-price")), qty: qty, opts: opts, img: mainImg.getAttribute("src") });
+      }
+      writeCart(list);
+      if (status) { status.hidden = false; }
+    });
+  }
+
+  // Cart page
+  var cartPage = document.querySelector("[data-cart-page]");
+  if (cartPage) {
+    var listEl = cartPage.querySelector("[data-cart-list]");
+    var emptyEl = cartPage.querySelector("[data-cart-empty]");
+    var summary = cartPage.querySelector("[data-cart-summary]");
+    var checkout = cartPage.querySelector("[data-checkout]");
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) { e.className = cls; }
+      if (text) { e.textContent = text; }
+      return e;
+    }
+    function checkoutHref(list, subtotal) {
+      if (CHECKOUT_URL) { return CHECKOUT_URL; }
+      var lines = ["Hello Ambiance,", "", "I would like to order:", ""];
+      list.forEach(function (it) {
+        lines.push(it.qty + " x " + it.name + (optsText(it.opts) ? " (" + optsText(it.opts) + ")" : "") + " - " + money(it.price * it.qty));
+      });
+      lines.push("", "Subtotal: " + money(subtotal), "", "Thank you!");
+      return "mailto:" + ORDER_EMAIL + "?subject=" + encodeURIComponent("Order request") + "&body=" + encodeURIComponent(lines.join("\n"));
+    }
+    function paintCart() {
+      var list = readCart();
+      var n = cartCount(list);
+      var subtotal = list.reduce(function (sum, it) { return sum + it.price * it.qty; }, 0);
+      listEl.textContent = "";
+      list.forEach(function (it, i) {
+        var li = el("li", "cart-row");
+        var img = el("img", "cart-thumb");
+        img.src = it.img; img.alt = ""; img.width = 208; img.height = 208;
+        var info = el("div", "cart-info");
+        info.appendChild(el("p", "cart-name", it.name));
+        if (optsText(it.opts)) { info.appendChild(el("p", "cart-opts", optsText(it.opts))); }
+        var rm = el("button", "cart-remove", "Remove");
+        rm.type = "button";
+        rm.addEventListener("click", function () { var l = readCart(); l.splice(i, 1); writeCart(l); paintCart(); });
+        info.appendChild(rm);
+        var q = el("div", "qty");
+        var minus = el("button", "qty-btn", "−"); minus.type = "button"; minus.setAttribute("aria-label", "Fewer " + it.name);
+        var val = el("output", "qty-val", String(it.qty));
+        var plus = el("button", "qty-btn", "+"); plus.type = "button"; plus.setAttribute("aria-label", "More " + it.name);
+        minus.addEventListener("click", function () { var l = readCart(); l[i].qty = Math.max(1, l[i].qty - 1); writeCart(l); paintCart(); });
+        plus.addEventListener("click", function () { var l = readCart(); l[i].qty = Math.min(99, l[i].qty + 1); writeCart(l); paintCart(); });
+        q.appendChild(minus); q.appendChild(val); q.appendChild(plus);
+        li.appendChild(img); li.appendChild(info); li.appendChild(q); li.appendChild(el("p", "cart-line", money(it.price * it.qty)));
+        listEl.appendChild(li);
+      });
+      cartPage.querySelector("[data-cart-summary-count]").textContent = n === 0 ? "" : n + (n === 1 ? " item" : " items");
+      cartPage.querySelector("[data-cart-subtotal]").textContent = money(subtotal);
+      emptyEl.hidden = n !== 0;
+      listEl.hidden = n === 0;
+      summary.hidden = n === 0;
+      if (n > 0) {
+        checkout.setAttribute("href", checkoutHref(list, subtotal));
+        if (CHECKOUT_URL) { checkout.setAttribute("rel", "noopener"); }
+      }
+    }
+    paintCart();
+  }
+
+  // Gift form: show the chosen logo file, accept a dragged file
+  var upload = document.querySelector("[data-upload]");
+  if (upload) {
+    var fileInput = document.getElementById("f-logo");
+    var titleEl = upload.querySelector("[data-upload-title]");
+    var idle = titleEl.textContent;
+    function paintFile() {
+      var f = fileInput.files && fileInput.files[0];
+      titleEl.textContent = f ? f.name : idle;
+      upload.classList.toggle("has-file", !!f);
+    }
+    fileInput.addEventListener("change", paintFile);
+    ["dragenter", "dragover"].forEach(function (t) { upload.addEventListener(t, function (e) { e.preventDefault(); upload.classList.add("is-over"); }); });
+    ["dragleave", "drop"].forEach(function (t) { upload.addEventListener(t, function (e) { e.preventDefault(); upload.classList.remove("is-over"); }); });
+    upload.addEventListener("drop", function (e) {
+      if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) { fileInput.files = e.dataTransfer.files; paintFile(); }
+    });
+  }
 
   // ---- Headline word rise ----
   function splitWords(el) {

@@ -10,7 +10,7 @@
   <meta property="og:title" content="Shop | Ambiance Creative">
   <meta property="og:image" content="./images/amb-05636.webp">
   <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./ambiance.css?v=20261208b">
+  <link rel="stylesheet" href="./ambiance.css?v=20261217d">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-page="shop">
@@ -18,13 +18,15 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-img" src="./images/ambiance-logo.webp" width="640" height="247" alt="Ambiance Creative, Home Inspired"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="./gifts.html">Gift Boxes</a>
+        <a href="./index.html">Home</a>
         <a href="./shop.html" aria-current="page">Shop</a>
+        <a href="./gifts.html">Gift Boxes</a>
         <a href="./story.html">About</a>
         <a href="./contact.html">Contact</a>
+        <a class="nav-cart" href="./cart.html" aria-label="Cart"><svg class="nav-cart-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Cart</span><span class="cart-count" data-cart-count></span></a>
         <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
@@ -45,82 +47,62 @@
         <h2 class="sr-only">All products</h2>
         <div class="filter-bar" data-filter-bar role="group" aria-label="Filter products">
           <div class="chips"><button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button><button type="button" class="chip" data-filter="candles" aria-pressed="false">Candles</button><button type="button" class="chip" data-filter="tumblers" aria-pressed="false">Tumblers</button><button type="button" class="chip" data-filter="stickers" aria-pressed="false">Stickers</button><button type="button" class="chip" data-filter="benches" aria-pressed="false">Benches</button></div>
-          <p class="filter-count" data-filter-count aria-live="polite">10 items</p>
         </div>
         <ul class="products products--shop" data-filter-grid>
           <li class="product" data-cat="candles">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05716.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its lid resting beside it, on a white table">
-              <img src="./images/amb-05720.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its label lid leaning on the tin">
-              <img src="./images/amb-05728.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A white 4 oz tin candle with its lid beside it, seen from a different angle">
-              <img src="./images/amb-05730.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 62%" alt="A closed white 4 oz tin candle on a white table">
-            </div>
-            <div class="product-body"><h3>White 4 oz Candle</h3><p>Fills a room. Five scents.</p></div>
-            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="White 4 oz Candle" aria-label="Order the White 4 oz Candle">Order</a></div>
+            <a class="frame-link" href="./candle-4oz.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05716.webp" width="1333" height="2000" alt="A white 4 oz tin candle with its lid resting beside it, on a white table" loading="lazy"></div></a>
+            <div class="product-body"><h3>4 oz Candle</h3><p>White or copper, in six scents.</p></div>
+            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm" href="./candle-4oz.html" aria-label="Order 4 oz Candle">Order</a></div>
           </li>
           <li class="product" data-cat="candles">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-copper-4oz.webp" width="1400" height="1400" loading="lazy" decoding="async" style="object-position:50% 50%" alt="A copper 4 oz Burn Slow tin candle with its label lid leaning on the tin, on a white table">
-              <img src="./images/amb-05644.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:30% 62%" alt="A copper 4 oz Burn Slow tin candle beside a wooden dish of Ambiance cards">
-            </div>
-            <div class="product-body"><h3>Copper 4 oz Candle</h3><p>Warm copper for any shelf.</p></div>
-            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Copper 4 oz Candle" aria-label="Order the Copper 4 oz Candle">Order</a></div>
+            <a class="frame-link" href="./candle-6oz.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-candle-6oz-peach-mango.webp" width="1000" height="1000" alt="A 6 oz Peach Mango candle in a clear glass jar with a black lid, on a white table in an orchard" loading="lazy"></div></a>
+            <div class="product-body"><h3>6 oz Candle</h3><p>Clear glass jar, in six scents.</p></div>
+            <div class="product-foot"><span class="price">$12</span><a class="btn btn--sm" href="./candle-6oz.html" aria-label="Order 6 oz Candle">Order</a></div>
           </li>
           <li class="product" data-cat="candles">
-            <div class="frame"><img src="./images/amb-candle-shelf.webp" width="1400" height="1400" loading="lazy" decoding="async" style="object-position:30% 50%" alt="Clear glass Fresh Air and Wildflower Meadow candles on a wooden shelf"></div>
-            <div class="product-body"><h3>6 oz Clear Glass Candle</h3><p>Light it at dinner.</p></div>
-            <div class="product-foot"><span class="price">$12</span><a class="btn btn--sm js-order" href="#" data-product="6 oz Clear Glass Candle" aria-label="Order the 6 oz Clear Glass Candle">Order</a></div>
+            <a class="frame-link" href="./candle-9oz.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-candle-9oz-peach-mango.webp" width="1000" height="1000" alt="A 9 oz Peach Mango candle in a clear glass jar with a black lid, on a white table in an orchard" loading="lazy"></div></a>
+            <div class="product-body"><h3>9 oz Candle</h3><p>A longer burn, in six scents.</p></div>
+            <div class="product-foot"><span class="price">$16</span><a class="btn btn--sm" href="./candle-9oz.html" aria-label="Order 9 oz Candle">Order</a></div>
+          </li>
+          <li class="product" data-cat="candles">
+            <a class="frame-link" href="./candle-10oz.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-candle-10oz-peach-mango.webp" width="1000" height="1000" alt="A 10 oz Peach Mango candle in a matte black jar, on a white table in an orchard" loading="lazy"></div></a>
+            <div class="product-body"><h3>10 oz Candle</h3><p>Matte black jar, in six scents.</p></div>
+            <div class="product-foot"><span class="price">$20</span><a class="btn btn--sm" href="./candle-10oz.html" aria-label="Order 10 oz Candle">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05733.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with the outline of New Mexico in black">
-              <img src="./images/amb-05743.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with the outline of New Mexico in gold">
-              <img src="./images/amb-05740.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with New Mexico in teal script">
-              <img src="./images/amb-05745.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with the words New Mexico repeated in gold">
-            </div>
+            <a class="frame-link" href="./tumbler-new-mexico.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05733.webp" width="1333" height="2000" alt="A clear glass tumbler printed with the outline of New Mexico, with a bamboo lid and glass straw" loading="lazy"></div></a>
             <div class="product-body"><h3>New Mexico Tumbler</h3><p>Iced coffee with home pride.</p></div>
-            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Tumbler" aria-label="Order the New Mexico Tumbler">Order</a></div>
+            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm" href="./tumbler-new-mexico.html" aria-label="Order New Mexico Tumbler">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05747.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A frosted glass tumbler printed with the word Mama in gold">
-              <img src="./images/amb-05750.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A frosted glass tumbler printed with the word Mama in black">
-              <img src="./images/amb-05753.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A frosted glass tumbler printed with the word Mama in pink">
-            </div>
+            <a class="frame-link" href="./tumbler-mama.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05747.webp" width="1333" height="2000" alt="A frosted glass tumbler printed with the word Mama in gold, with a bamboo lid and glass straw" loading="lazy"></div></a>
             <div class="product-body"><h3>Mama Frosted Tumbler</h3><p>A gift she'll use every day.</p></div>
-            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Mama Frosted Tumbler" aria-label="Order the Mama Frosted Tumbler">Order</a></div>
+            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm" href="./tumbler-mama.html" aria-label="Order Mama Frosted Tumbler">Order</a></div>
           </li>
           <li class="product" data-cat="tumblers">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05737.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with a yellow Navajo design">
-              <img src="./images/amb-05738.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 58%" alt="A clear glass tumbler printed with a gold Navajo design">
-            </div>
+            <a class="frame-link" href="./tumbler-navajo.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05737.webp" width="1333" height="2000" alt="A clear glass tumbler printed with a gold Navajo design, with a bamboo lid and glass straw" loading="lazy"></div></a>
             <div class="product-body"><h3>Navajo Design Tumbler</h3><p>Southwest color for mornings.</p></div>
-            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm js-order" href="#" data-product="Navajo Design Tumbler" aria-label="Order the Navajo Design Tumbler">Order</a></div>
+            <div class="product-foot"><span class="price">$10</span><a class="btn btn--sm" href="./tumbler-navajo.html" aria-label="Order Navajo Design Tumbler">Order</a></div>
           </li>
           <li class="product" data-cat="stickers">
-            <div class="frame"><img src="./images/amb-05816.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A New Mexico sticker in four colors, held in its packet"></div>
+            <a class="frame-link" href="./sticker-new-mexico.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05816.webp" width="1333" height="2000" alt="A New Mexico sticker in orange, peach, yellow and aqua lettering, in a black pouch held in a hand" loading="lazy"></div></a>
             <div class="product-body"><h3>New Mexico Sticker</h3><p>Four colors of home.</p></div>
-            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Sticker" aria-label="Order the New Mexico Sticker">Order</a></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm" href="./sticker-new-mexico.html" aria-label="Order New Mexico Sticker">Order</a></div>
           </li>
           <li class="product" data-cat="stickers">
-            <div class="frame"><img src="./images/amb-05818.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A yucca flower sticker, held in its packet"></div>
+            <a class="frame-link" href="./sticker-yucca.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05818.webp" width="1333" height="2000" alt="A green yucca plant sticker in a black pouch held in a hand" loading="lazy"></div></a>
             <div class="product-body"><h3>Yucca Sticker</h3><p>The state flower, in bloom.</p></div>
-            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="Yucca Sticker" aria-label="Order the Yucca Sticker">Order</a></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm" href="./sticker-yucca.html" aria-label="Order Yucca Sticker">Order</a></div>
           </li>
           <li class="product" data-cat="stickers">
-            <div class="frame"><img src="./images/amb-05823.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 45%" alt="A heart-shaped New Mexico sticker, held in its packet"></div>
+            <a class="frame-link" href="./sticker-heart.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05823.webp" width="1333" height="2000" alt="A peach heart-shaped New Mexico sticker in a black pouch held in a hand" loading="lazy"></div></a>
             <div class="product-body"><h3>New Mexico Heart Sticker</h3><p>Love where you live.</p></div>
-            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm js-order" href="#" data-product="New Mexico Heart Sticker" aria-label="Order the New Mexico Heart Sticker">Order</a></div>
+            <div class="product-foot"><span class="price">$5</span><a class="btn btn--sm" href="./sticker-heart.html" aria-label="Order New Mexico Heart Sticker">Order</a></div>
           </li>
           <li class="product" data-cat="benches">
-            <div class="frame frame--rotate" data-rotate>
-              <img class="is-on" src="./images/amb-05619.webp" width="1333" height="2000" loading="lazy" decoding="async" style="object-position:50% 35%" alt="The top of a white wooden cross bench with a red bow and the cross cut-out">
-              <img src="./images/amb-05609.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:40% 50%" alt="A white wooden cross bench tied with a red bow on a green lawn">
-              <img src="./images/amb-05598.webp" width="2000" height="1333" loading="lazy" decoding="async" style="object-position:55% 50%" alt="A white wooden cross bench with a red bow, seen from the side">
-            </div>
+            <a class="frame-link" href="./bench.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-bench-top.webp" width="1200" height="1200" alt="The top of a white wooden bench with a cross cut into it and a red bow tied around it" loading="lazy"></div></a>
             <div class="product-body"><h3>Wooden Cross Bench</h3><p>Handmade, and ready to gift with a bow.</p></div>
-            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm js-order" href="#" data-product="Wooden Cross Bench" aria-label="Order the Wooden Cross Bench">Order</a></div>
+            <div class="product-foot"><span class="price">$279</span><a class="btn btn--sm" href="./bench.html" aria-label="Order Wooden Cross Bench">Order</a></div>
           </li>
         </ul>
       </div>
@@ -165,6 +147,6 @@
   </footer>
 
   <script src="./liquid.js" defer></script>
-  <script src="./ambiance.js?v=20261208b" defer></script>
+  <script src="./ambiance.js?v=20261217d" defer></script>
 </body>
 </html>

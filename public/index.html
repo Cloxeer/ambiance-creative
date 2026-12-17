@@ -12,7 +12,7 @@
   <meta property="og:image" content="./images/amb-05636.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./ambiance.css?v=20261208b">
+  <link rel="stylesheet" href="./ambiance.css?v=20261217d">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
@@ -20,13 +20,15 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html#top" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-img" src="./images/ambiance-logo.webp" width="640" height="247" alt="Ambiance Creative, Home Inspired"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="./gifts.html">Gift Boxes</a>
+        <a href="./index.html" aria-current="page">Home</a>
         <a href="./shop.html">Shop</a>
+        <a href="./gifts.html">Gift Boxes</a>
         <a href="./story.html">About</a>
         <a href="./contact.html">Contact</a>
+        <a class="nav-cart" href="./cart.html" aria-label="Cart"><svg class="nav-cart-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Cart</span><span class="cart-count" data-cart-count></span></a>
         <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
@@ -69,7 +71,7 @@
       <div class="bokeh" aria-hidden="true" data-bg="#134b4f" data-c1="#a9d6d5" data-c2="#ffffff" data-light="#a9d6d5" data-alpha="55" data-light-intensity="24"></div>
       <div class="wrap">
         <figure class="gifts-banner" data-reveal>
-          <div class="frame"><img data-parallax src="./images/amb-05828.webp" width="2000" height="1333" loading="lazy" alt="Hands packing an Ambiance Creative gift bag beside a box of candles at a table outdoors"></div>
+          <div class="frame"><img src="./images/amb-giftbag-crop.webp" width="2400" height="800" loading="lazy" alt="Hands packing an Ambiance Creative gift bag beside a box of candles and tins on a table outdoors"></div>
         </figure>
         <div class="gifts-row">
           <div class="gifts-copy">
@@ -97,23 +99,23 @@
         </div>
         <ul class="products">
           <li class="product" data-reveal>
-            <div class="frame"><img src="./images/amb-05716.webp" width="1333" height="2000" loading="lazy" alt="A white 4 oz tin candle with its lid resting beside it, on a white table"></div>
-            <div class="product-body"><h3>White 4 oz Candle</h3><p>Fills a room. Five scents.</p></div>
+            <a class="frame-link" href="./candle-4oz.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05716.webp" width="1333" height="2000" loading="lazy" alt="A white 4 oz tin candle with its lid resting beside it, on a white table"></div></a>
+            <div class="product-body"><h3><a class="product-link" href="./candle-4oz.html">4 oz Candle</a></h3><p>White or copper, in six scents.</p></div>
             <div class="product-foot"><span class="price">$10</span></div>
           </li>
           <li class="product" data-reveal style="--d:0.08s">
-            <div class="frame"><img src="./images/amb-05733.webp" width="1333" height="2000" loading="lazy" alt="A clear glass tumbler printed with the outline of New Mexico, with a bamboo lid and glass straw"></div>
-            <div class="product-body"><h3>New Mexico Tumbler</h3><p>Your iced coffee, with some home pride.</p></div>
+            <a class="frame-link" href="./tumbler-new-mexico.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05733.webp" width="1333" height="2000" loading="lazy" alt="A clear glass tumbler printed with the outline of New Mexico, with a bamboo lid and glass straw"></div></a>
+            <div class="product-body"><h3><a class="product-link" href="./tumbler-new-mexico.html">New Mexico Tumbler</a></h3><p>Your iced coffee, with some home pride.</p></div>
             <div class="product-foot"><span class="price">$10</span></div>
           </li>
           <li class="product" data-reveal style="--d:0.16s">
-            <div class="frame"><img src="./images/amb-05747.webp" width="1333" height="2000" loading="lazy" alt="A frosted glass tumbler printed with the word Mama in gold, with a bamboo lid and glass straw"></div>
-            <div class="product-body"><h3>Mama Frosted Tumbler</h3><p>A gift she'll use every day.</p></div>
+            <a class="frame-link" href="./tumbler-mama.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05747.webp" width="1333" height="2000" loading="lazy" alt="A frosted glass tumbler printed with the word Mama in gold, with a bamboo lid and glass straw"></div></a>
+            <div class="product-body"><h3><a class="product-link" href="./tumbler-mama.html">Mama Frosted Tumbler</a></h3><p>A gift she'll use every day.</p></div>
             <div class="product-foot"><span class="price">$10</span></div>
           </li>
           <li class="product" data-reveal style="--d:0.24s">
-            <div class="frame"><img src="./images/amb-05737.webp" width="1333" height="2000" loading="lazy" alt="A clear glass tumbler printed with a gold Navajo design, with a bamboo lid and glass straw"></div>
-            <div class="product-body"><h3>Navajo Design Tumbler</h3><p>Southwest color for your mornings.</p></div>
+            <a class="frame-link" href="./tumbler-navajo.html" tabindex="-1" aria-hidden="true"><div class="frame"><img src="./images/amb-05737.webp" width="1333" height="2000" loading="lazy" alt="A clear glass tumbler printed with a gold Navajo design, with a bamboo lid and glass straw"></div></a>
+            <div class="product-body"><h3><a class="product-link" href="./tumbler-navajo.html">Navajo Design Tumbler</a></h3><p>Southwest color for your mornings.</p></div>
             <div class="product-foot"><span class="price">$10</span></div>
           </li>
         </ul>
@@ -190,6 +192,6 @@
 
   <script src="./liquid.js" defer></script>
   <script src="./bokeh.js" defer></script>
-  <script src="./ambiance.js?v=20261208b" defer></script>
+  <script src="./ambiance.js?v=20261217d" defer></script>
 </body>
 </html>

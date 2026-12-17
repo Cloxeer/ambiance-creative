@@ -10,7 +10,7 @@
   <meta property="og:title" content="Contact | Ambiance Creative">
   <meta property="og:image" content="./images/amb-05636.webp">
   <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./ambiance.css?v=20261208b">
+  <link rel="stylesheet" href="./ambiance.css?v=20261217d">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-page="contact">
@@ -18,13 +18,15 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html#top" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-img" src="./images/ambiance-logo.webp" width="640" height="247" alt="Ambiance Creative, Home Inspired"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="./gifts.html">Gift Boxes</a>
+        <a href="./index.html">Home</a>
         <a href="./shop.html">Shop</a>
+        <a href="./gifts.html">Gift Boxes</a>
         <a href="./story.html">About</a>
         <a href="./contact.html" aria-current="page">Contact</a>
+        <a class="nav-cart" href="./cart.html" aria-label="Cart"><svg class="nav-cart-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Cart</span><span class="cart-count" data-cart-count></span></a>
         <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
@@ -45,7 +47,6 @@
           <li><span class="contact-label">Email</span><a href="mailto:orders@ambianceinspired.com">orders@ambianceinspired.com</a></li>
           <li><span class="contact-label">Phone</span><a href="tel:+15759978566">(575) 997-8566</a></li>
           <li><span class="contact-label">Where</span><a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Mesa%2C%20New%20Mexico" target="_blank" rel="noopener noreferrer" aria-label="La Mesa, New Mexico, open in Google Maps (opens in a new tab)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><span>La Mesa,<br>New Mexico</span></a></li>
-          <li><span class="contact-label">Markets</span><p>[Market name], [day]</p></li>
         </ul>
 
         <div class="request-col" data-reveal style="--d:0.1s">
@@ -104,6 +105,6 @@
   </footer>
 
   <script src="./liquid.js" defer></script>
-  <script src="./ambiance.js?v=20261208b" defer></script>
+  <script src="./ambiance.js?v=20261217d" defer></script>
 </body>
 </html>

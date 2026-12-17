@@ -10,7 +10,7 @@
   <meta property="og:title" content="Gift Boxes | Ambiance Creative">
   <meta property="og:image" content="./images/amb-giftbox.webp">
   <link rel="preload" href="./fonts/garamond.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="./ambiance.css?v=20261208b">
+  <link rel="stylesheet" href="./ambiance.css?v=20261217d">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body data-page="gifts">
@@ -18,13 +18,15 @@
 
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-star" src="./images/ac-star.svg" width="24" height="24" alt=""><span class="logo-mark">Ambiance Creative</span><span class="logo-tag">Home Inspired</span></a>
+      <a class="logo" href="./index.html" aria-label="Ambiance Creative, home"><img class="logo-img" src="./images/ambiance-logo.webp" width="640" height="247" alt="Ambiance Creative, Home Inspired"></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="./gifts.html" aria-current="page">Gift Boxes</a>
+        <a href="./index.html">Home</a>
         <a href="./shop.html">Shop</a>
+        <a href="./gifts.html" aria-current="page">Gift Boxes</a>
         <a href="./story.html">About</a>
         <a href="./contact.html">Contact</a>
+        <a class="nav-cart" href="./cart.html" aria-label="Cart"><svg class="nav-cart-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 8.5h13l-1 11.5h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg><span>Cart</span><span class="cart-count" data-cart-count></span></a>
         <a class="btn btn--sm js-gift" href="./gifts.html#request">Request a Gift Box</a>
       </nav>
     </div>
@@ -81,7 +83,7 @@
     <section class="section section--grey" id="how">
       <div class="wrap split split--about">
         <figure class="split-media" data-reveal>
-          <div class="frame frame--wide"><img data-parallax src="./images/amb-05828.webp" width="2000" height="1333" loading="lazy" alt="Two women from the Ambiance family packing gift bags at an outdoor table"></div>
+          <div class="frame frame--wide"><img data-parallax style="--pos:22% 50%" src="./images/amb-05828.webp" width="2000" height="1333" loading="lazy" alt="Two women from the Ambiance family packing gift bags at an outdoor table"></div>
         </figure>
         <div class="split-copy">
           <h2 class="display" data-reveal>How it works</h2>
@@ -98,7 +100,7 @@
       <div class="wrap quote-form-grid">
         <div>
           <h2 class="display" data-reveal>Let's put your box together!</h2>
-          <p class="lead" data-reveal style="--d:0.08s">We'll get back to you within <span class="nowrap">[1 business day]</span>.</p>
+          <p class="lead" data-reveal style="--d:0.08s">We'll get back to you within 2 business days.</p>
         </div>
         <div class="form-card" data-reveal style="--d:0.1s">
           <form class="form" data-mailto-form data-subject="Gift box request">
@@ -109,6 +111,12 @@
               <select id="f-box" name="box"><option value="Warm Thanks">Warm Thanks</option><option value="Warmest Thanks" selected>Warmest Thanks</option><option value="Not sure yet">Not sure yet</option></select></div>
             <div class="field"><label for="f-qty">How many</label><input id="f-qty" name="quantity" type="number" min="1" inputmode="numeric"></div>
             <div class="field"><label for="f-date">Needed by</label><input id="f-date" name="needed-by" type="date"></div>
+            <fieldset class="field field--wide scent-field"><legend>Candle scent</legend>
+              <div class="scent-grid"><label class="scent-opt"><input type="radio" name="scent" value="Peach Mango" data-label="Candle scent"><span>Peach Mango</span></label><label class="scent-opt"><input type="radio" name="scent" value="Fresh Air" data-label="Candle scent"><span>Fresh Air</span></label><label class="scent-opt"><input type="radio" name="scent" value="Burn Slow" data-label="Candle scent"><span>Burn Slow</span></label><label class="scent-opt"><input type="radio" name="scent" value="Wildflower Meadow" data-label="Candle scent"><span>Wildflower Meadow</span></label><label class="scent-opt"><input type="radio" name="scent" value="Barbershop" data-label="Candle scent"><span>Barbershop</span></label><label class="scent-opt"><input type="radio" name="scent" value="Vintage Chrome" data-label="Candle scent"><span>Vintage Chrome</span></label><label class="scent-opt"><input type="radio" name="scent" value="Not sure, help me pick" data-label="Candle scent"><span>Not sure, help me pick</span></label></div>
+              <p class="field-help">Want more than one scent? Tell us in the notes.</p></fieldset>
+            <div class="field field--wide"><label class="upload" for="f-logo" data-upload><span class="upload-title" data-upload-title>Upload your logo or drag it here</span><span class="upload-sub">PNG, JPG, PDF or AI. Used on the 16 oz tumbler in the Warmest Thanks box.</span></label>
+              <input id="f-logo" name="logo" type="file" accept=".png,.jpg,.jpeg,.pdf,.ai,image/png,image/jpeg,application/pdf" class="sr-only"></div>
+            <div class="field field--wide"><label for="f-notes">Notes <span>(optional)</span></label><textarea id="f-notes" name="message" rows="4" placeholder="Card message, colors, delivery details..."></textarea></div>
             <div class="form-actions">
               <button class="btn" type="submit">Send Request</button>
               <p class="form-note" data-form-note hidden role="status">Your email app should open with your request. If it does not, write to us at orders@ambianceinspired.com.</p>
@@ -157,6 +165,6 @@
   </footer>
 
   <script src="./liquid.js" defer></script>
-  <script src="./ambiance.js?v=20261208b" defer></script>
+  <script src="./ambiance.js?v=20261217d" defer></script>
 </body>
 </html>
