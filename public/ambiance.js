@@ -195,7 +195,15 @@
           o.setAttribute("aria-pressed", String(on));
         });
         chosen[name] = b.getAttribute("data-value");
-        showImage(b.getAttribute("data-img"), b.getAttribute("data-alt"));
+        var src = b.getAttribute("data-img");
+        var alt = b.getAttribute("data-alt");
+        var onlyColor = b.getAttribute("data-color");
+        if (name === "Color" && chosen.Color === "White") {
+          // Back to white: show the tin for the scent that is picked
+          var scent = product.querySelector('[data-opt="Scent"][data-color].is-on');
+          if (scent) { src = scent.getAttribute("data-img"); alt = scent.getAttribute("data-alt"); }
+        }
+        if (!onlyColor || chosen.Color === onlyColor) { showImage(src, alt); }
         syncThumbs();
       });
     });

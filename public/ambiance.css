@@ -404,7 +404,7 @@ h1, h2, h3 { text-wrap: balance; }
 /* Gift band photo is cut exactly 3:1, so it shows whole */
 .gifts-banner .frame img { object-position: 50% 50%; }
 /* 4 oz white tin and tumblers: frame the product, keep the straw in view */
-img[src*="amb-05716"] { object-position: 50% 44% !important; }
+img[src*="amb-05716"], img[src*="amb-05718"], img[src*="amb-05720"], img[src*="amb-05723"], img[src*="amb-05726"], img[src*="amb-05728"] { object-position: 50% 44% !important; }
 .pdp[data-id^="tumbler"] .pdp-main img, .products--shop .product[data-cat="tumblers"] .frame img { object-position: 50% 34%; }
 
 /* Cards that link to a product page (home and shop) */
